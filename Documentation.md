@@ -34,6 +34,7 @@ From [boltanimdata.asm](https://github.com/ShiningForceCentral/SF2DISASM/blob/bu
 >     6. Frame Flags (loop, end, etc)
 >     7. Destination plane / layer (i.e. (foreground or background)
 Not sure how reliable this information is though - ie. From boltanimdata.asm, assuming 8 bytes-per-frame. Byte 0 seems to have 2 fixed values ($0 or $FF) which does not seem to fit with byte 0 being a position offset. Additionally, each list appears to be an odd number of bytes in total (re: bolt and blaze).
+![image](https://github.com/user-attachments/assets/09969702-79d7-4fca-8e73-3ef865f90fe4)
 
 ### 1.2. Modifiability of Bolt Anim
 `NOT VERIFIED`
