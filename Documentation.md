@@ -9,15 +9,15 @@ Documenting how spell animations are known to work.
 # Outstanding Questions
 1. Using boltanimdata.asm as the proof-of-concept:
     1. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/_new#11-bolt-anim-structure)) What does the data in boltanimdata.asm indicate? Is is per-frame animation data or something else (more like particle behaviour data?)
-    2. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/_new#12-modifiability-of-bolta-anim) How much of the spell can be modified just in boltanimdata.asm, vs having to modify spellanimationSetup_Bolt & spellanimationUpdate_Bolt? i.e. how much of the spell can be 'scripted'
+    2. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#12-modifiability-of-bolt-anim) How much of the spell can be modified just in boltanimdata.asm, vs having to modify spellanimationSetup_Bolt & spellanimationUpdate_Bolt? i.e. how much of the spell can be 'scripted'
 2. Looking at spells in general:
-    1. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/_new#11-bolt-anim-structure)) How similar is the structure of all spells? Are they structured similarly to Bolt (spellanimationSetup_X, spellanimationUpdate_X, commandList)?
-    2. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/_new#11-bolt-anim-structure)) Are the "commandLists" (i.e. boltanimdata.asm) structured the same for all spells?
-    3. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/_new#11-bolt-anim-structure)) Can the code for the "commandLists" be moved into their own files (just like boltanimdata.asm)?
-    4. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/_new#11-bolt-anim-structure)) Can we expand to include invocations as well? (Are they just specialised spells)
+    1. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#21-structure-of-all-spells)) How similar is the structure of all spells? Are they structured similarly to Bolt (spellanimationSetup_X, spellanimationUpdate_X, commandList)?
+    2. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#22-similarity-of-commandlists)) Are the "commandLists" (i.e. boltanimdata.asm) structured the same for all spells?
+    3. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#23-commandlists-separate-files)) Can the code for the "commandLists" be moved into their own files (just like boltanimdata.asm)?
+    4. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#24-including-evocations)) Can we expand to include invocations as well? (Are they just specialised spells)
 3. Looking to expand to support new spells:
-    1. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/_new#11-bolt-anim-structure)) Can new spells be created?
-    2. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/_new#11-bolt-anim-structure)) Can the code for spells be moved to their own files (i.e. spellanimationSetup_X, spellanimationUpdate_X)?
+    1. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#31-creating-new-spells)) Can new spells be created?
+    2. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#32-separating-all-spell-logic)) Can the code for spells be moved to their own files (i.e. spellanimationSetup_X, spellanimationUpdate_X)?
     
 
 ## 1. Bolt Anim Proof-Of-Concept
