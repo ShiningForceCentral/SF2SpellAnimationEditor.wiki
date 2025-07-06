@@ -1,3 +1,7 @@
+TODO: Seems like many of the answers are in https://github.com/ShiningForceCentral/SF2DISASM/pull/28. Just need to parse the data and possibly complete the PR first.
+
+***
+
 Documenting how spell animations are known to work.
 
 # References
