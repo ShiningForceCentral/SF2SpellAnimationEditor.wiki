@@ -9,10 +9,11 @@ Documenting how spell animations are known to work.
     * Subroutine [spellanimationSetup_Bolt](https://github.com/ShiningForceCentral/SF2DISASM/blob/5968bddcdccbc20013ea5e78db0f0a14eaee77ac/disasm/code/gameflow/battle/battlescenes/battlesceneengine_2.asm#L1847)
     * Subroutine [spellanimationUpdate_Bolt](https://github.com/ShiningForceCentral/SF2DISASM/blob/5968bddcdccbc20013ea5e78db0f0a14eaee77ac/disasm/code/gameflow/battle/battlescenes/battlesceneengine_2.asm#L6162C1-L6162C26)
 * [boltanimdata.asm](https://github.com/ShiningForceCentral/SF2DISASM/blob/build/standard/disasm/data/graphics/battles/spells/animations/boltanimdata.asm)
+* [Glacial's Documentation Work](https://github.com/Accumulus41/SF2DISASM/blob/master/disasm/data/graphics/battles/spells/animations/boltanimdata.asm)
 
 # Outstanding Questions
 1. Using boltanimdata.asm as the proof-of-concept:
-    1. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/_new#11-bolt-anim-structure)) What does the data in boltanimdata.asm indicate? Is is per-frame animation data or something else (more like particle behaviour data?)
+    1. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#11-bolt-anim-structure)) What does the data in boltanimdata.asm indicate? Is is per-frame animation data or something else (more like particle behaviour data?)
     2. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#12-modifiability-of-bolt-anim) How much of the spell can be modified just in boltanimdata.asm, vs having to modify spellanimationSetup_Bolt & spellanimationUpdate_Bolt? i.e. how much of the spell can be 'scripted'
 2. Looking at spells in general:
     1. ([Link](https://github.com/ShiningForceCentral/SF2SpellAnimationEditor/wiki/Documentation#21-structure-of-all-spells)) How similar is the structure of all spells? Are they structured similarly to Bolt (spellanimationSetup_X, spellanimationUpdate_X, commandList)?
@@ -33,7 +34,7 @@ From [Glacial's Work](https://github.com/Accumulus41/SF2DISASM/blob/master/disas
 >     * b2-3: Y-offset
 >     * b4-5: Starting tile
 >     * b6: ?? 
->     * b7 tile dimensions (0011 for width dimensions; 1100 for height dimensions)
+>     * b7: tile dimensions (0011 for width dimensions; 1100 for height dimensions)
 >          * 00 = x1
 >          * 01 = x2
 >          * 10 = x3
