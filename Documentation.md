@@ -28,17 +28,17 @@ Documenting how spell animations are known to work.
 ### 1.1. Bolt anim Structure
 `NOT VERIFIED`
 
-From [boltanimdata.asm](https://github.com/ShiningForceCentral/SF2DISASM/blob/build/standard/disasm/data/graphics/battles/spells/animations/boltanimdata.asm). With some help from ChatGPT, we have the following assumption that this list of data represents 8 bytes per-frame:
->     0. Frame Y-offset
->     1. Frame X-offset
->     2. Frame duration or delay
->     3. Tile index base (the tile to render)
->     4. Draw Flags (v/h flip, ???)
->     5. Tile Map Offset or index (what does this refer to, specifically)
->     6. Frame Flags (loop, end, etc)
->     7. Destination plane / layer (i.e. (foreground or background)
-Not sure how reliable this information is though - ie. From boltanimdata.asm, assuming 8 bytes-per-frame. Byte 0 seems to have 2 fixed values ($0 or $FF) which does not seem to fit with byte 0 being a position offset. Additionally, each list appears to be an odd number of bytes in total (re: bolt and blaze).
-![image](https://github.com/user-attachments/assets/09969702-79d7-4fca-8e73-3ef865f90fe4)
+From [Glacial's Work](https://github.com/Accumulus41/SF2DISASM/blob/master/disasm/data/graphics/battles/spells/animations/boltanimdata.asm), [boltanimdata.asm](https://github.com/ShiningForceCentral/SF2DISASM/blob/build/standard/disasm/data/graphics/battles/spells/animations/boltanimdata.asm). Seems to define:
+>     * b0-1: X-offset
+>     * b2-3: Y-offset
+>     * b4-5: Starting tile
+>     * b6: ?? 
+>     * b7 tile dimensions (0011 for width dimensions; 1100 for height dimensions)
+>          * 00 = x1
+>          * 01 = x2
+>          * 10 = x3
+>          * 11 = x4
+>          e.g. 1011 would be width x4 and height x3 tiles
 
 ### 1.2. Modifiability of Bolt Anim
 `NOT VERIFIED`
