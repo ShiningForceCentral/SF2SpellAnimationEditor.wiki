@@ -28,7 +28,7 @@ Documenting how spell animations are known to work.
 ### 1.1. Bolt anim Structure
 `NOT VERIFIED`
 
-From [Glacial's Work](https://github.com/Accumulus41/SF2DISASM/blob/master/disasm/data/graphics/battles/spells/animations/boltanimdata.asm), [boltanimdata.asm](https://github.com/ShiningForceCentral/SF2DISASM/blob/build/standard/disasm/data/graphics/battles/spells/animations/boltanimdata.asm). Seems to define:
+From [Glacial's Work](https://github.com/Accumulus41/SF2DISASM/blob/master/disasm/data/graphics/battles/spells/animations/boltanimdata.asm), [boltanimdata.asm](https://github.com/ShiningForceCentral/SF2DISASM/blob/build/standard/disasm/data/graphics/battles/spells/animations/boltanimdata.asm) seems to define:
 >     * b0-1: X-offset
 >     * b2-3: Y-offset
 >     * b4-5: Starting tile
